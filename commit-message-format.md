@@ -8,13 +8,13 @@
 ```
 
 > * __type__  
-> feat (feature)  
-fix (bug fix)  
-docs (documentation)  
-style (formatting, missing semi colons, …)  
-refactor  
-test (when adding missing tests)  
-chore (maintain)
+> feat (feature) : 새로운 기능 추가
+fix (bug fix) : 사용에 영향이 있는 버그 수정
+docs (documentation) : 사용설명서 등의 문서 수정
+style (formatting, missing semi colons, …) : 코드 자체에 영향을 미치지 않는 컨벤션 등 수정  
+refactor : 기능에 영향을 미치지 않는 코드 수정
+test (when adding missing tests)
+chore (maintain) : 기타 잡일
 > * __scope__ : commit이 생긴 장소(클래스, 파일, 폴더 등)  
 > * __subject__ : 내가 무엇을 끝냈는지에 대해 명령조로 작성
 > ```change Readme file```, ```add gitignore file```  
