@@ -16,7 +16,7 @@ refactor : 기능에 영향을 미치지 않는 코드 수정
 test (when adding missing tests)
 chore (maintain) : 기타 잡일
 > * __scope__ : commit이 생긴 장소(클래스, 파일, 폴더 등)  
-> * __subject__ : 내가 무엇을 끝냈는지에 대해 명령조로 작성
+> * __subject__ : 내가 무엇을 끝냈는지에 대해 명령조로 작성(꼭 영어가 아니여도 됨)  
 > ```change Readme file```, ```add gitignore file```  
 > (changed, changes 와 같은 변형형이 아닌 현재형을 사용하세요.)
 > (첫 알파벳을 대문자로 작성하지 마세요.)
