@@ -1,3 +1,8 @@
+**들어가며**
+
+calendar 프로젝트를 진행하면서 window나 element의 크기를 알수 있는 property를 사용할 기회가 생겼다. 사용했던 속성 및 비슷한 속성들에 대해  정리한 내용을 공유한다.
+
+
 ##1. element.offsetHeight, element.offsetWidth##
 - 일반적으로 엘리먼트의 전체 크기를 알고 싶다면, `offsetWidth`와 `offsetHeight` 속성을 가져오면 된다.
 이 속성은 엘리먼트의 패딩과 보더, 스크롤바의 사이즈를 포함한 값을 리턴한다.
