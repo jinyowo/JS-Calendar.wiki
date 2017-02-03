@@ -14,7 +14,7 @@
 ### 1. issue#87 [go](https://github.com/jinyowo/NTSCalendar/issues/87)
 Today버튼을 눌렀을 때 현재 달력에 있는 반복일정이 그대로 남아 있는 버그
 > * 문제점  
-<img src="/bugImg/87.png" width="500">    
+<img src="bugImg/87.png" width="500">    
 * 원인   
     달력이 바뀔 때 마다 일정 내역을 reset해주어야하는데, today버튼으로 달력을 갱신하는 부분에서 일정 reset을 깜빡했다.
 * 해결  
@@ -32,7 +32,7 @@ Today버튼을 눌렀을 때 현재 달력에 있는 반복일정이 그대로 �
 ### 2. issue#91 [go](https://github.com/jinyowo/NTSCalendar/issues/91)
 반복 일정이 한달만 반복되는 버그
 > * 문제점  
-<img src="/bugImg/91.png" width="500">    
+<img src="bugImg/91.png" width="500">    
 * 원인   
     `ScheduleDisplay.getThisMonthEvent()`이 생기면서 key값으로 이번 달에 해당하는 일정을 받아오는데, 반복일정의 시작이 이번달 이전일 경우 반복일정을 받아오지 못한다.
 * 해결  
@@ -70,7 +70,7 @@ Today버튼을 눌렀을 때 현재 달력에 있는 반복일정이 그대로 �
 data-date속성이 이상하게 들어가는 버그
 > * 문제점  
 2017년 12월에서 2018년 1월로 화살표 버튼으로 넘어갈 때 1월달력에서 12월부분의 data-date가 2018년도로 표시된다.
-<img src="/bugImg/96.png" width="500">
+<img src="bugImg/96.png" width="500">
 * 원인   
     `Calendar.moveCalendar()`에서 화살표를 누르는 것을 기점으로 연도를 판단한다. 하지만 지금 달력을 그릴 때 지난달과 이번달의 연도가 똑같다고 구현되어 있어서 특수한 경우(지난달과 이번달의 연도가 다른경우(예)12월에서 1월로 넘어갈 때) 버그가 발생한다.
 * 해결    
@@ -91,7 +91,7 @@ data-date속성이 이상하게 들어가는 버그
 한 key에 반복일정과 일반일정이 섞여 있을때 일반일정이 다른 달에도 표시되는 버그
 > * 문제점  
 한 key에 반복일정과 일반일정이 섞여 있을때 일반일정이 다른 달에도 표시된다.
-<img src="/bugImg/116.png" width="500">
+<img src="bugImg/116.png" width="500">
 * 원인   
     `isRepeatEvent()`에서 key값에 반복일정이 하나라도 포함되어 잇으면 이것이 한 키에 해당하는 배열 전체에 적용되기 때문에 일반일정이 해당되지 않는 월에서도 나타나게 된다.
 * 해결    
@@ -116,8 +116,8 @@ data-date속성이 이상하게 들어가는 버그
 ### 5. issue#122 [go](https://github.com/jinyowo/NTSCalendar/issues/122)
 한 key에 반복일정과 일반일정이 섞여 있을때 position값이 바뀌는 버그
 > * 문제점  
-한 key에 반복일정과 일반일정이 섞여 있을때 position값이 바뀌어 일정 정보가 잘못 표기된다.
-<img src="/bugImg/122.png" width="500">
+한 key에 반복일정과 일반일정이 섞여 있을때 position값이 바뀌어 일정 정보가 잘못 표기된다.  
+![](bugImg/122.jpg)
 * 원인   
     position은 해당 key에 일정object가 들어있는 순서대로 정해져야 하는데, 반복일정이 포함되는 경우는 반복일정에 별도의 position값을 지정하게되어 제대로 된 정보를 받아오지 못한다.
 * 해결    
