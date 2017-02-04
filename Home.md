@@ -1,1 +1,3 @@
-Welcome to the NTSCalendar wiki!
+### Wiki 제목 구분
+- `*`  : 프로젝트 진행에 필요한 내용   
+- `**` : 기술문서 공유 
