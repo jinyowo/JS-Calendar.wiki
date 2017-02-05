@@ -216,7 +216,7 @@ outerHeight와 outerWidth는 두 브라우저 모두 전체화면 크기 상태�
 
 - 창(window)틀의 크기가 된다.
 
-
+![](http://cfile23.uf.tistory.com/original/2624D14C56F80D2A0337E7)
 
 참고:
 https://developer.mozilla.org/en-US/docs/Web/API/CSS_Object_Model/Determining_the_dimensions_of_elements
