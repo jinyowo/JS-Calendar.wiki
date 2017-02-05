@@ -137,6 +137,8 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 >
 > scrollHeight와 scrollWidth의 경우는 조금 다르다. 보이지 않지만 scroll로 표현되는 전체영역의 값을 나타낸다. 그러므로 css의 값들과 상관없이 위와 같은 결과가 나오게 된다. 
 
+:lollipop:위 예제를 아래와 같이 정리해보았다.
+
 ## 1. element.offsetHeight, element.offsetWidth
 
 - 일반적으로 엘리먼트의 전체 크기를 알고 싶다면, `offsetWidth`와 `offsetHeight` 속성을 가져오면 된다.
