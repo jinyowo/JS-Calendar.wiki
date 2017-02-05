@@ -69,10 +69,10 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 </body>
 </html>
 ```
-
+<br/>
 :heavy_check_mark:위코드의 결과는 아래 그림과 같다.
 ![](https://github.com/likelion-lulushu/NTS_Intern/blob/master/document/%E1%84%8B%E1%85%A8%E1%84%8C%E1%85%A61.png)
-
+<br/>
 :heavy_check_mark:위코드에서 css부분부터 살펴보도록 하자
 
 >border두게를 50px으로 지정하고, content의 width와 height를 각각 200px, 100px로 설정하였다.
