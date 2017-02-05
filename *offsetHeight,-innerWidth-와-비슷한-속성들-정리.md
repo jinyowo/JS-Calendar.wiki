@@ -171,6 +171,7 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 
 # 윈도우 창 크기(window object property)
 
+### 예제
 우선 예제부터 살펴보도록 하자
 ```html
   <h1>innerwidth</h1>
