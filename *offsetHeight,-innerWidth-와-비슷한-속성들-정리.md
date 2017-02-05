@@ -70,6 +70,7 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 </html>
 ```
 
+위코드의 결과는 아래 그림과 같다.
 ![](https://github.com/likelion-lulushu/NTS_Intern/blob/master/document/%E1%84%8B%E1%85%A8%E1%84%8C%E1%85%A61.png)
 
 
