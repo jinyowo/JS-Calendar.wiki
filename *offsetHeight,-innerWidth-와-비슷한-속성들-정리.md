@@ -171,23 +171,8 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 
 # 윈도우 창 크기(window object property)
 
-## window.innerWidth, window.innerHeight
-
-- 창(window)틀을 뺀 내용과 스크롤을 포함한 크기이다.
-
-## window.outerWidth, window.outerHeight
-
-- 창(window)틀의 크기가 된다.
-
-아래 그림들은 직접 위 속성들을 크롬(chrome)과 사파리(safari)에서 테스트해본 결과이다.
-
-innerHeight 크기 다른것을 알수 있다. 사파리와 크롬의 창 윗부분의 크기가 다르기 때문이다.
-
-outerHeight와 outerWidth는 모든 브라우저에서는 같은 결과가 나오는 반면에
-
-innerHeight와 innerWidth는 브라우저 별로 window틀의 크기가 다르므로 다르게 나오게 된다.
-
-```
+우선 예제부터 살펴보도록 하자
+```html
   <h1>innerwidth</h1>
     <span></span>
     <h1>innerheight</h1>
@@ -208,9 +193,29 @@ innerHeight와 innerWidth는 브라우저 별로 window틀의 크기가 다르�
         span[3].innerHTML = outerheight;
     </script>
 ```
+>위 코드를 설명하자면 window객체에 4가지 property를 사용하여 그값을 html에 출력하였다.
+<br/>
 
+위 코드의 결과는 아래와 같다.
 ![](https://github.com/likelion-lulushu/NTS_Intern/blob/master/document/%EC%82%AC%ED%8C%8C%EB%A6%AC.png)
 ![](https://github.com/likelion-lulushu/NTS_Intern/blob/master/document/%ED%81%AC%EB%A1%AC.png)
+> inner
+
+## window.innerWidth, window.innerHeight
+
+- 창(window)틀을 뺀 내용과 스크롤을 포함한 크기이다.
+
+## window.outerWidth, window.outerHeight
+
+- 창(window)틀의 크기가 된다.
+
+아래 그림들은 직접 위 속성들을 크롬(chrome)과 사파리(safari)에서 테스트해본 결과이다.
+
+innerHeight 크기 다른것을 알수 있다. 사파리와 크롬의 창 윗부분의 크기가 다르기 때문이다.
+
+outerHeight와 outerWidth는 모든 브라우저에서는 같은 결과가 나오는 반면에
+
+innerHeight와 innerWidth는 브라우저 별로 window틀의 크기가 다르므로 다르게 나오게 된다.
 
 참고:
 https://developer.mozilla.org/en-US/docs/Web/API/CSS_Object_Model/Determining_the_dimensions_of_elements
