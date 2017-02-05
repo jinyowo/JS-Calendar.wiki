@@ -1,5 +1,4 @@
-:black_large_square: 
-### 들어가며
+### 들어가며 :black_large_square:
 
 calendar 프로젝트를 진행하면서 window나 element의 크기를 알수 있는 property를 사용할 기회가 생겼다. 사용했던 속성 및 비슷한 속성들에 대해  정리한 내용을 공유한다.
 
