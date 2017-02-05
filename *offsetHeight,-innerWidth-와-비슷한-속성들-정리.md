@@ -202,8 +202,9 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 ![](https://github.com/likelion-lulushu/NTS_Intern/blob/master/document/%ED%81%AC%EB%A1%AC.png)
 > 위 그림들은 4가지 속성들을 크롬(chrome)과 사파리(safari)에서 테스트해본 결과이다.
 innerHeight 크기 다른것을 알수 있다. 사파리와 크롬의 창 윗부분의 크기가 다르기 때문이다.
-outerHeight와 outerWidth는 모든 브라우저에서는 같은 결과가 나오는 반면에
-innerHeight와 innerWidth는 브라우저 별로 window틀의 크기가 다르므로 다르게 나오게 된다.
+outerHeight와 outerWidth는 두 브라우저 모두 전체화면 크기 상태에서 테스트하였기때문에 전체화면의 크기만큼의 값이 나오게 된다.
+하지만 innerHeight와 innerWidth는 브라우저 별로 window틀의 크기가 다르므로 다르게 나오게 된다.
+
 <br/>
 :lollipop:위 예제를 아래와 같이 정리해보았다.
 
