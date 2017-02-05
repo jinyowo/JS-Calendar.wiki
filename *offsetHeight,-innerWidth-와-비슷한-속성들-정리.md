@@ -200,7 +200,12 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 위 코드의 결과는 아래와 같다.
 ![](https://github.com/likelion-lulushu/NTS_Intern/blob/master/document/%EC%82%AC%ED%8C%8C%EB%A6%AC.png)
 ![](https://github.com/likelion-lulushu/NTS_Intern/blob/master/document/%ED%81%AC%EB%A1%AC.png)
-> inner
+> 위 그림들은 4가지 속성들을 크롬(chrome)과 사파리(safari)에서 테스트해본 결과이다.
+innerHeight 크기 다른것을 알수 있다. 사파리와 크롬의 창 윗부분의 크기가 다르기 때문이다.
+outerHeight와 outerWidth는 모든 브라우저에서는 같은 결과가 나오는 반면에
+innerHeight와 innerWidth는 브라우저 별로 window틀의 크기가 다르므로 다르게 나오게 된다.
+<br/>
+:lollipop:위 예제를 아래와 같이 정리해보았다.
 
 ## window.innerWidth, window.innerHeight
 
@@ -210,13 +215,7 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 
 - 창(window)틀의 크기가 된다.
 
-아래 그림들은 직접 위 속성들을 크롬(chrome)과 사파리(safari)에서 테스트해본 결과이다.
 
-innerHeight 크기 다른것을 알수 있다. 사파리와 크롬의 창 윗부분의 크기가 다르기 때문이다.
-
-outerHeight와 outerWidth는 모든 브라우저에서는 같은 결과가 나오는 반면에
-
-innerHeight와 innerWidth는 브라우저 별로 window틀의 크기가 다르므로 다르게 나오게 된다.
 
 참고:
 https://developer.mozilla.org/en-US/docs/Web/API/CSS_Object_Model/Determining_the_dimensions_of_elements
