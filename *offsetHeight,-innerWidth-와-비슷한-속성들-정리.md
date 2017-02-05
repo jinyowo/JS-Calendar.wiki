@@ -73,7 +73,26 @@ LoremIpsumissimplydummytextoftheprintingandtypesettingindustry.Lorem Ipsum has b
 위코드의 결과는 아래 그림과 같다.
 ![](https://github.com/likelion-lulushu/NTS_Intern/blob/master/document/%E1%84%8B%E1%85%A8%E1%84%8C%E1%85%A61.png)
 
+위코드에서 css부분부터 살펴보도록 하자
 
+border두게를 50px으로 지정하고, content의 width와 height를 각각 200px, 100px로 설정하였다.
+margin은 10px, padding은 20px로 지정하였다.
+background-color는 skyblue로 지정하였고, 보통 div안의 content 배경을 지정하면 padding까지 배경이 지정된다.
+그래서 background-color를 padding을 제외한 content까지만 적용하여, content와 padding을 가시적으로 분리되도록 설정하였다.
+그리고 overflow-x와 overflow-y를 사용하여 x,y축에서 각각 내용이 넘칠때 scroll로 표현하여 넘치는 내용을 볼수 있도록 설정하였다.
+```html
+      #test {
+            border: 50px solid black;
+            width: 200px;
+            height: 100px;
+            margin: 10px;
+            padding: 20px;
+            background-color:skyblue;
+            background-clip:content-box;
+            overflow-x: scroll;
+            overflow-y: scroll;
+        }
+```
 
 ##1. element.offsetHeight, element.offsetWidth##
 - 일반적으로 엘리먼트의 전체 크기를 알고 싶다면, `offsetWidth`와 `offsetHeight` 속성을 가져오면 된다.
