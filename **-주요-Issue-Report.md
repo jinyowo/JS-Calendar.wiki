@@ -1,5 +1,5 @@
 
-# 주요 Issue Report(반복일정, data-date 관련)
+## 주요 Issue Report(반복일정, data-date 관련)
 
 ### 주요 Issue List
 1. [Today버튼을 눌렀을 때 현재 달력에 있는 반복일정이 그대로 남아 있는 버그](#1-issue87-go)
