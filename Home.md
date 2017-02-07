@@ -5,7 +5,7 @@
 ## 기술문서
 * 장원석
   * [offsetHeight, innerWidth 와 비슷한 속성들 정리](https://github.com/jinyowo/NTSCalendar/wiki/**offsetHeight,-innerWidth-와-비슷한-속성들-정리)
-  * [moment.js에 대하여](https://github.com/jinyowo/NTSCalendar/wiki/**-moment.js에-대하여)
+  * [moment.js (날짜관련 작업을 위한 자바스크립트 라이브러리)](https://github.com/jinyowo/NTSCalendar/wiki/** moment.js (날짜관련 작업을 위한 자바스크립트 라이브러리))
 * 안미리
   * [1주차](https://github.com/jinyowo/NTSCalendar/wiki/**-안미리-기술문서(1))
   * [2주차](https://github.com/jinyowo/NTSCalendar/wiki/**-안미리-기술문서(2))
