@@ -87,6 +87,49 @@ var time = momnet("시간문자열").isValid();   //return true or false
 
 
 
+#### 정형화된 시간정보(Format Dates)
+
+아래코드와 같이 자신이 원하는 형태의 시간정보를 생성할수 있다.
+
+```html
+moment().format('MMMM Do YYYY, h:mm:ss a'); // February 8th 2017, 6:30:39 pm
+moment().format('dddd');                    // Wednesday
+moment().format("MMM Do YY");               // Feb 8th 17
+moment().format('YYYY [escaped] YYYY');     // 2017 escaped 2017
+moment().format();                          // 2017-02-08T18:30:39+09:00
+```
+
+
+
+#### 상대적인 시간(Relative Time)
+
+특정시간정보가 지금으로부터 어느정도의 시간거리를 가지고 있는지 알수 있다.
+
+```html
+moment("20111031", "YYYYMMDD").fromNow(); // 5 years ago
+moment("20120620", "YYYYMMDD").fromNow(); // 5 years ago
+moment().startOf('day').fromNow();        // 19 hours ago
+moment().endOf('day').fromNow();          // in 5 hours
+moment().startOf('hour').fromNow();       // 34 minutes ago
+```
+
+
+
+#### 달력관련 날짜 및 시간정보
+
+```html
+moment().subtract(10, 'days').calendar(); // 01/29/2017
+moment().subtract(6, 'days').calendar();  // Last Thursday at 6:36 PM
+moment().subtract(3, 'days').calendar();  // Last Sunday at 6:36 PM
+moment().subtract(1, 'days').calendar();  // Yesterday at 6:36 PM
+moment().calendar();                      // Today at 6:36 PM
+moment().add(1, 'days').calendar();       // Tomorrow at 6:36 PM
+moment().add(3, 'days').calendar();       // Saturday at 6:36 PM
+moment().add(10, 'days').calendar();      // 02/18/2017
+```
+
+
+
 #### 배열(Array)를 이용한 시간정보 생성
 
 배열을 통해서 시간정보를 생성할수도 있다.
@@ -103,4 +146,57 @@ moment([2010]);        // January 1st
 moment([2010, 6]);     // July 1st
 moment([2010, 6, 10]); // July 10th
 ```
+
+
+
+#### 시간차이 계산
+
+월차이를 구하는 코드 예제를 보자. 간편하다
+
+```html
+moment('2016-06','YYYY-MM').diff('2015-01','month');     //17
+
+```
+
+
+
+
+
+#### 여러가지 메소드와 경우의 수가 존재하므로 설명없이 예제코드들을 나열해보록 하겠다. 필요한 예제들만 골라서 사용하면 되겠다.(설명이 필요할것 같은 부분만 주석으로 설명하겠다.)
+
+
+
+```html
+moment().format()	 //2017-02-08T18:44:10+09:00
+moment().toString()	  //Wed Feb 08 2017 18:44:10 GMT+0900
+moment('2013-11-16') - moment('2013-11-15') 	 //86400000
+moment().endOf('day')	  //1486565999999
+
+var now = moment('2013-11-22');   //finish와 같은날로 지정 
+var start = moment('2013-11-10');
+var finish = moment('2013-11-22');
+var event = moment('2013-11-16').endOf('day');    //2013년 11월 16일의 끝나는 시점. 2013년 11월 16일 11시 59분 59초
+
+
+event.diff(start)	  //604799999    event시점에서 start시점을 뺀 시간 단위 밀리초 (시간정보는 시간이 흐를수록 값이 커진다.)
+event.diff(finish)	    //-432000001
+moment().format('YYYY-MM-DD')	//2017-02-08
+moment().format('YYYY')	     //2017
+moment().format('MM-DD')	//02-08
+moment(start).add('years',1).calendar()	        //11/10/2014  start시점에 1년을 더한다.
+now.diff(start) > 0 && now.diff(finish) < 0	       //false           now시점이 start와 finish 사이에 있는지
+moment('Tue Dec 23 12:02:08 EST 2014').format()	 //2014-12-24T02:02:08+09:00
+moment().format('MMMM Do [at] h:mm:ss a')   //February 8th at 6:44 pm [] 괄호로 감싸서 데이터 중간에 문자나 특수문자 입력가능
+moment('2015/04/02 12:00').subtract('hours',9).format('YYYY/MM/DD hh:mm')	
+  // 2015/04/02 03:00   시점에서 9시간을 빼고 정해진 포맷대로 출력
+moment('1/1/0001').format()	   // 2001-01-01T00:00:00+09:00
+moment('0001-01-01').format()	//0001-01-01T00:00:00+09:00
+moment().format('MMMM D, YYYY')	   // February 8, 2017
+now.isBetween(start, finish, '(]'))	 //true  start 시점 < now시점 <= finish시점인지 
+```
+
+ 위와 같이 몇가지만 간단히 정리해보았지만 여러가지 조합과 method가 있으니 더 많은 정보를 얻고자 하는 사람은 아래 사이트를 참고하길 바란다.
+
+   https://momentjs.com
+
 
