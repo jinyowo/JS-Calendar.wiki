@@ -195,7 +195,8 @@ moment().format('MMMM D, YYYY')	   // February 8, 2017
 now.isBetween(start, finish, '(]'))	 //true  start 시점 < now시점 <= finish시점인지 
 ```
 
- 
+ 위와 같이 몇가지만 간단히 정리해보았지만 여러가지 조합과 method가 있으니 더 많은 정보를 얻고자 하는 사람은 아래 사이트를 참고하길 바란다.
 
+   https://momentjs.com
 
 
