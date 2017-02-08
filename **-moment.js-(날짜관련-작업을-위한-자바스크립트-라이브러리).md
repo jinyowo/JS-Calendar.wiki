@@ -87,6 +87,49 @@ var time = momnet("시간문자열").isValid();   //return true or false
 
 
 
+#### 정형화된 시간정보(Format Dates)
+
+아래코드와 같이 자신이 원하는 형태의 시간정보를 생성할수 있다.
+
+```html
+moment().format('MMMM Do YYYY, h:mm:ss a'); // February 8th 2017, 6:30:39 pm
+moment().format('dddd');                    // Wednesday
+moment().format("MMM Do YY");               // Feb 8th 17
+moment().format('YYYY [escaped] YYYY');     // 2017 escaped 2017
+moment().format();                          // 2017-02-08T18:30:39+09:00
+```
+
+
+
+#### 상대적인 시간(Relative Time)
+
+특정시간정보가 지금으로부터 어느정도의 시간거리를 가지고 있는지 알수 있다.
+
+```html
+moment("20111031", "YYYYMMDD").fromNow(); // 5 years ago
+moment("20120620", "YYYYMMDD").fromNow(); // 5 years ago
+moment().startOf('day').fromNow();        // 19 hours ago
+moment().endOf('day').fromNow();          // in 5 hours
+moment().startOf('hour').fromNow();       // 34 minutes ago
+```
+
+
+
+#### 달력관련 날짜 및 시간정보
+
+```html
+moment().subtract(10, 'days').calendar(); // 01/29/2017
+moment().subtract(6, 'days').calendar();  // Last Thursday at 6:36 PM
+moment().subtract(3, 'days').calendar();  // Last Sunday at 6:36 PM
+moment().subtract(1, 'days').calendar();  // Yesterday at 6:36 PM
+moment().calendar();                      // Today at 6:36 PM
+moment().add(1, 'days').calendar();       // Tomorrow at 6:36 PM
+moment().add(3, 'days').calendar();       // Saturday at 6:36 PM
+moment().add(10, 'days').calendar();      // 02/18/2017
+```
+
+
+
 #### 배열(Array)를 이용한 시간정보 생성
 
 배열을 통해서 시간정보를 생성할수도 있다.
@@ -103,4 +146,17 @@ moment([2010]);        // January 1st
 moment([2010, 6]);     // July 1st
 moment([2010, 6, 10]); // July 10th
 ```
+
+
+
+#### 시간차이 계산
+
+월차이를 구하는 코드 예제를 보자.
+
+```html
+moment('2016-06','YYYY-MM').diff('2015-01','month');     //17
+
+```
+
+
 
