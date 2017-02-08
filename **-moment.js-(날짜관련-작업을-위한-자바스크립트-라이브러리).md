@@ -160,3 +160,48 @@ moment('2016-06','YYYY-MM').diff('2015-01','month');     //17
 
 
 
+
+
+#### 여러가지 메소드와 경우의 수가 존재하므로 설명없이 예제코드들을 나열해보록 하겠다. 필요한 예제들만 골라서 사용하면 되겠다.(설명이 필요할것 같은 부분만 주석으로 설명하겠다.)
+
+
+
+```html
+moment()	  //1486547050092
+moment(moment())	//1486547050092
+moment().format()	 //2017-02-08T18:44:10+09:00
+moment().toString()	  //Wed Feb 08 2017 18:44:10 GMT+0900
+moment('2013-11-16') - moment('2013-11-15') 	 //86400000
+moment().endOf('day')	  //1486565999999
+
+var now = moment('2013-11-22');   //finish와 같은날로 지정 
+var start = moment('2013-11-10');
+var finish = moment('2013-11-22');
+var event = moment('2013-11-16').endOf('day');
+
+
+event.diff(start)	  //604799999
+event.diff(finish)	    //-432000001
+moment().format('YYYY-MM-DD')	//2017-02-08
+moment().format('YYYY')	     //2017
+moment().format('MM-DD')	//02-08
+start.diff(finish)	//-1036800000
+finish.diff(start)	//1036800000
+moment(start).add('years',1).calendar()	        //11/10/2014
+now.diff(start) > 0 && now.diff(finish) < 0	       //false
+moment(moment())	//1486547050099
+moment('Tue Dec 23 12:02:08 EST 2014').format()	 //2014-12-24T02:02:08+09:00
+moment().format('MMMM Do [at] h:mm:ss a')	  //February 8th at 6:44 pm
+moment('2015/04/02 12:00').subtract('hours',9).format('YYYY/MM/DD hh:mm')	
+  // 2015/04/02 03:00
+moment('1/1/0001').format()	   // 2001-01-01T00:00:00+09:00
+moment('0001-01-01').format()	//0001-01-01T00:00:00+09:00
+moment().format('MMMM D, YYYY')	   // February 8, 2017
+event.diff(start)/1000/60	  //10079.999983333333
+now.isBetween(start, finish, '(]'))	 //true
+```
+
+ 
+
+
+
