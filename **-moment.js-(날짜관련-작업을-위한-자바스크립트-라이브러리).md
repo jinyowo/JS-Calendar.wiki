@@ -175,28 +175,24 @@ moment().endOf('day')	  //1486565999999
 var now = moment('2013-11-22');   //finish와 같은날로 지정 
 var start = moment('2013-11-10');
 var finish = moment('2013-11-22');
-var event = moment('2013-11-16').endOf('day');
+var event = moment('2013-11-16').endOf('day');    //2013년 11월 16일의 끝나는 시점. 2013년 11월 16일 11시 59분 59초
 
 
-event.diff(start)	  //604799999
+event.diff(start)	  //604799999    event시점에서 start시점을 뺀 시간 단위 밀리초 (시간정보는 시간이 흐를수록 값이 커진다.)
 event.diff(finish)	    //-432000001
 moment().format('YYYY-MM-DD')	//2017-02-08
 moment().format('YYYY')	     //2017
 moment().format('MM-DD')	//02-08
-start.diff(finish)	//-1036800000
-finish.diff(start)	//1036800000
-moment(start).add('years',1).calendar()	        //11/10/2014
-now.diff(start) > 0 && now.diff(finish) < 0	       //false
-moment(moment())	//1486547050099
+moment(start).add('years',1).calendar()	        //11/10/2014  start시점에 1년을 더한다.
+now.diff(start) > 0 && now.diff(finish) < 0	       //false           now시점이 start와 finish 사이에 있는지
 moment('Tue Dec 23 12:02:08 EST 2014').format()	 //2014-12-24T02:02:08+09:00
-moment().format('MMMM Do [at] h:mm:ss a')	  //February 8th at 6:44 pm
+moment().format('MMMM Do [at] h:mm:ss a')   //February 8th at 6:44 pm [] 괄호로 감싸서 데이터 중간에 문자나 특수문자 입력가능
 moment('2015/04/02 12:00').subtract('hours',9).format('YYYY/MM/DD hh:mm')	
-  // 2015/04/02 03:00
+  // 2015/04/02 03:00   시점에서 9시간을 빼고 정해진 포맷대로 출력
 moment('1/1/0001').format()	   // 2001-01-01T00:00:00+09:00
 moment('0001-01-01').format()	//0001-01-01T00:00:00+09:00
 moment().format('MMMM D, YYYY')	   // February 8, 2017
-event.diff(start)/1000/60	  //10079.999983333333
-now.isBetween(start, finish, '(]'))	 //true
+now.isBetween(start, finish, '(]'))	 //true  start 시점 < now시점 <= finish시점인지 
 ```
 
  
