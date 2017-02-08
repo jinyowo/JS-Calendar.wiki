@@ -167,8 +167,6 @@ moment('2016-06','YYYY-MM').diff('2015-01','month');     //17
 
 
 ```html
-moment()	  //1486547050092
-moment(moment())	//1486547050092
 moment().format()	 //2017-02-08T18:44:10+09:00
 moment().toString()	  //Wed Feb 08 2017 18:44:10 GMT+0900
 moment('2013-11-16') - moment('2013-11-15') 	 //86400000
