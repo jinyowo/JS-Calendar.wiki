@@ -86,7 +86,8 @@ Node Package Manager의 약자인 npm은 Nodejs에서 사용하는 모듈을 패
 파일이 완성되었으면 다시 터미널로 돌아와 다음 명령어를 실행하면 압축된 파일이 생성되었음을 확인 할 수 있다.
 ```
 npm run uglify
-```
+```  
+![](./build/minifying.png)  
 또한, 여러개의 빌드 스크립트를 한꺼번에 실행 할 수도 있다. 아래와 같이 `build:js`로 npm run을 묶어서 저장한 후 `npm run build:js`로 실행하면 js에 관련된 빌드 스크립트들이 실행된다.
 ```Javascript
 {
