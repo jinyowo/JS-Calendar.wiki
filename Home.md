@@ -11,3 +11,5 @@
   * [2주차(npm 자바스크립트 빌드/data attribute)](https://github.com/jinyowo/NTSCalendar/wiki/**-안미리-기술문서(2))
 * 허진
   * [주요 Issue Report](https://github.com/jinyowo/NTSCalendar/wiki/**-주요-Issue-Report)
+  * [빌드에 대해서](https://github.com/jinyowo/NTSCalendar/wiki/**-Build에-대해서)  
+  * [commit 제대로하기](https://github.com/jinyowo/NTSCalendar/wiki/**-commit-제대로하기)
