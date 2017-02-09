@@ -15,9 +15,9 @@
 배포될 코드의 오류를 줄이기 위해 코드 검사를 하는 과정이다. 대표적으로 JSLint, JSHint, ESLint 등이 있으며 정해진 규칙에 따라 오류가 발생할만한 구문을 찾아준다. 옵션은 camel 표기법, 중괄호 생략, ES6문법, 비교문(== or ===), 세미콜론 등으로 굉장히 많지만 원하는 옵션을 키거나 끌 수 있다.  
 > 2. bundling (= packaging)  
 여러개로 모듈화 되어 있는 javascript, css파일들을 하나로 묶어줄 필요가 있다. 파일 수가 적을수록 HTTP 요청 수가 적어지고, 이것은 첫 페이지가 로드되는 시간을 줄여준다.  
-(before bundling)  
+**(before bundling)**  
 ![](./build/unbundle.png)    
-(after bundling)  
+**(after bundling)**   
 ![](./build/bundle.png)  
 HTTP 요청 수가 적어지면서 실제로 로드시간이 단축된 것을 확인할 수 있다.  
 > 3. minifying  
