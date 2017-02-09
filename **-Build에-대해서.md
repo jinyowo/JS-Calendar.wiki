@@ -106,3 +106,8 @@ npm run uglify
 ```
 > build:js = js관련 빌드 스크립트 실행  
 build:all = 모든 빌드 스크립트 실행
+
+***
+[참고하면 좋은 사이트]
+[npm scripts](https://css-tricks.com/why-npm-scripts/)
+[gulp vs Grunt vs Webpack](https://stackshare.io/stackups/gulp-vs-grunt-vs-webpack)
